@@ -10,6 +10,7 @@ It walks through the CPCB data, the city and year splits, the model code, a runn
 | Presentation | [PowerPoint](slides/AFML_Final_Presentation.pptx) · [PDF](slides/AFML_Final_Presentation.pdf) |
 | Dataset | [Official CPCB repository](https://airquality.cpcb.gov.in/ccr/#/repository/aqi) · [Data provenance](docs/DATA_SOURCES.md) |
 | Full experiments | [Run instructions](docs/REPRODUCE.md) · [Original executed notebooks](notebooks/executed/) · [Archived outputs](results/) |
+| Early station pilots | [GRU level and residual forecasts, Ridge probes and verification](pilots/) |
 
 ## What's in the repository
 

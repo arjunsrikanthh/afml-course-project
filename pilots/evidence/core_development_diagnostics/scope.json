@@ -1,0 +1,6 @@
+{
+  "role": "post-pilot exploratory validation diagnostics; not held-out performance",
+  "warning": "Checkpoint selection and comparison reuse the same small validation sets; estimates are optimistic. Existing test outcomes were already inspected.",
+  "inputs": "only target fit/validation histories through July 30; no test labels",
+  "models": "same GRU; level prediction vs last AQI plus learned residual; all other training settings unchanged"
+}
